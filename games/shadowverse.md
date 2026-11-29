@@ -9,10 +9,12 @@
 5. もみじ台のアウラ
 6. 証言台のアウラ
 7. 等身大のアウラ
+8. 撮影台のアウラ
 
 ref.
 - [「台」を含む三字熟語一覧](https://kanji.reader.bz/jukugo_3moji/%E5%8F%B0)
 - [町名の○○台（地名コレクション）](https://uub.jp/nam/marumarudai.html)
+- [from:@FRIEREN_PR アウラ - 検索 / X](https://x.com/search?q=from%3A%40FRIEREN_PR%20%20%E3%82%A2%E3%82%A6%E3%83%A9&src=typed_query&f=live)
 
 ## 2026-01
 
