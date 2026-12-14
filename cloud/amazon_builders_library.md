@@ -60,6 +60,3 @@
 - [ ] [Beyond five 9s: Lessons from our highest available data planes (ARC349-R1)](https://youtu.be/2L1S0zfnIzo) — Colm MacCarthaigh / Expert / re:Invent 2019
 - [ ] [Beyond five 9s: Lessons from our highest available data planes (ARC310)](https://www.youtube.com/watch?v=es9527rA_8I) — Colm MacCarthaigh / Expert / re:Invent 2022
 
----
-
-進捗: 記事 0 / 23 ・ 動画 0 / 12
