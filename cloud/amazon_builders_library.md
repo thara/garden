@@ -1,6 +1,7 @@
 # Amazon Builders' Library
 
 出典: https://aws.amazon.com/jp/builders-library/ （2026-12-14 時点）
+
 タイトルは日本語版サイトの表記そのまま。難易度は Intermediate < Advanced < Expert。
 
 ---
