@@ -1,0 +1,3 @@
+- [ ] [AI時代に真のエンジニアであるためには | ミッチェル・ハシモト - YouTube](https://www.youtube.com/watch?v=qHrXR1KYVjg)
+- [ ] [「バイブコーディング」は業界にとって害悪か | ケーシー・ムラトーリ - YouTube](https://www.youtube.com/watch?v=KNuBSNffSUo)
+- [ ] [ジョナサン・ブロウ — AIがコーディングを解決したのなら、なぜ私のソフトウェアは以前のままなのか？ - YouTube](https://www.youtube.com/watch?v=IRK8h67ol7Q&t=1s)
