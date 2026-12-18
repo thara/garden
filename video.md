@@ -2,3 +2,4 @@
 - [ ] [「バイブコーディング」は業界にとって害悪か | ケーシー・ムラトーリ - YouTube](https://www.youtube.com/watch?v=KNuBSNffSUo)
 - [ ] [ジョナサン・ブロウ — AIがコーディングを解決したのなら、なぜ私のソフトウェアは以前のままなのか？ - YouTube](https://www.youtube.com/watch?v=IRK8h67ol7Q&t=1s)
 - [ ] [GopherCon 2017: Understanding Channels - Kavya Joshi - YouTube](https://www.youtube.com/watch?v=KBZlN0izeiY)
+  - https://x.com/ohmypy/status/2132799611521601553
