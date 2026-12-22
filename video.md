@@ -6,3 +6,4 @@
 
 - [@Tsodingが語るLLMについての真面目な考察 - YouTube](https://www.youtube.com/watch?v=fqE6-UpOiBk)
 - [‪@Tsoding‬ on how to survive as a programmer in the age of AI - YouTube](https://www.youtube.com/watch?v=U9dKu7bi9Ik)
+- [AIを使わざるを得ない状況が作られている - YouTube](https://www.youtube.com/watch?v=ARHcuI_Zsmc)
