@@ -2,3 +2,5 @@
 - [nothings (Sean Barrett)](https://github.com/nothings)
 - [djb (Daniel J. Bernstein)](https://cr.yp.to/djb.html)
 - [Tsoding](https://github.com/tsoding)
+- [cmuratori (Casey Muratori)](https://github.com/cmuratori)
+- [Jonathan Blow](https://en.wikipedia.org/wiki/Jonathan_Blow)
