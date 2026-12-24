@@ -67,5 +67,6 @@
     - [プログラミング言語の形式的意味論入門 - 丸善出版 理工・医学・人文社会科学の専門書出版社](https://www.maruzen-publishing.co.jp/book/b10121873.html)
 
 - [A Better UTF-8 Automaton | orlp.net](https://orlp.net/blog/utf8-dfa/)
-
+- [You should read Programming as Theory Building - codeutopia.net](https://codeutopia.net/blog/2026/05/09/you-should-read-programming-as-theory-building/)
 - [Peter Naur, Programming as Theory Building(1985)](https://pages.cs.wisc.edu/~remzi/Naur.pdf)
+
