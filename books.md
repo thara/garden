@@ -67,3 +67,5 @@
     - [プログラミング言語の形式的意味論入門 - 丸善出版 理工・医学・人文社会科学の専門書出版社](https://www.maruzen-publishing.co.jp/book/b10121873.html)
 
 - [A Better UTF-8 Automaton | orlp.net](https://orlp.net/blog/utf8-dfa/)
+
+- [Linear Algebra Done Right](https://linear.axler.net/LADR4e.pdf)
