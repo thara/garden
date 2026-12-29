@@ -42,3 +42,5 @@ Desktop app
 - [Craig — Multi-track Voice Channel Recording Bot for Discord](https://craig.chat/)
 - [lobehub/lobehub: 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.](https://github.com/lobehub/lobehub)
 - [sherlock-project/sherlock: Hunt down social media accounts by username across social networks](https://github.com/sherlock-project/sherlock)
+- [laramies/theHarvester: E-mails, subdomains and names Harvester - OSINT](https://github.com/laramies/theharvester)
+- [exiftool/exiftool: ExifTool meta information reader/writer](https://github.com/exiftool/exiftool)
