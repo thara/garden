@@ -69,3 +69,9 @@
 - [A Better UTF-8 Automaton | orlp.net](https://orlp.net/blog/utf8-dfa/)
 
 - [Linear Algebra Done Right](https://linear.axler.net/LADR4e.pdf)
+
+- https://x.com/__gfx__/status/2138086706314375270?LW=BE2lF7fv78WY_ubr38I&s=20
+    - [実力も運のうち　能力主義は正義か？: 書籍- 早川書房オフィシャルサイト｜ミステリ・SF・海外文学・ノンフィクションの世界へ](https://www.hayakawa-online.co.jp/shop/g/g0005210016/)
+    - [メリトクラシー | 株式会社講談社BECK](https://kodansha-beck.co.jp/publications/%E3%83%A1%E3%83%AA%E3%83%88%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%BC)
+    - [正義論　改訂版](https://www.kinokuniya.co.jp/f/dsg-08-EK-1127410)
+    - [再生産](https://www.kinokuniya.co.jp/f/dsg-01-9784938661243)
