@@ -18,3 +18,7 @@
     - [Enter The Arena: Simplifying Memory Management (Talk)](https://www.dgtlgrove.com/p/enter-the-arena-talk)
     - [Untangling Lifetimes: The Arena Allocator - by Ryan Fleury](https://www.dgtlgrove.com/p/untangling-lifetimes-the-arena-allocator)
     - https://github.com/nothings/stb
+
+## Systems Programming
+
+- [How to use OSER · OSER Docs](https://oser.cc/guide/)
